@@ -1,0 +1,12 @@
+* /etc/profile を開く
+<pre><code># vi /etc/profile</code></pre>
+
+* vi でprofile に下記を追記
+<pre><code>PROXY='<hoge>.<hoge>.<hoge>:8080'
+export http_proxy=$PROXY
+export HTTP_PROXY=$PROXY
+export https_proxy=$PROXY
+export HTTPS_PROXY=$PROXY</code></pre>
+
+* 変更した設定を反映させる 
+<pre><code># source /etc/profile</code></pre>
