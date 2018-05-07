@@ -3,7 +3,10 @@
 ** メモリサイズを「2048MB」以上に変更
 * インストール
 ** ソフトウェア選択の「サーバー(GUI使用)」を選択し、選択した環境のアドオンで「開発ツール」を選択
-** ネットワークとホスト名で
+** ネットワークとホスト名でイーサネット(enpOs3)を「オフ」→「オン」にする
+* インストール後、GUIからCLIに変更するため、以下のコマンドを実行
+<pre><code># systemctl set-default multi-user.target
+# shutdown -hr now</code></pre>
 
 * /etc/profile を開く
 <pre><code># vi /etc/profile</code></pre>
