@@ -1,12 +1,26 @@
+
+* 仮想イメージ作成
+** メモリサイズを「2048MB」以上に変更
+* インストール
+** ソフトウェア選択の「サーバー(GUI使用)」を選択し、選択した環境のアドオンで「開発ツール」を選択
+** ネットワークとホスト名で
+
 * /etc/profile を開く
 <pre><code># vi /etc/profile</code></pre>
 
 * vi でprofile に下記を追記
-<pre><code>PROXY='<hoge>.<hoge>.<hoge>:8080'
+<pre><code>PROXY='proxy.<hoge>.<hoge>:8080'
 export http_proxy=$PROXY
 export HTTP_PROXY=$PROXY
 export https_proxy=$PROXY
 export HTTPS_PROXY=$PROXY</code></pre>
 
+bq. 　※上記が上手くいかない場合は、下記に変更
+<pre><code>export http_proxy=proxy.<hoge>.<hoge>:8080
+export HTTP_PROXY=proxy.<hoge>.<hoge>:8080
+export https_proxy=proxy.<hoge>.<hoge>:8080
+export HTTPS_PROXY=proxy.<hoge>.<hoge>:8080</code></pre>
+
 * 変更した設定を反映させる 
+
 <pre><code># source /etc/profile</code></pre>
