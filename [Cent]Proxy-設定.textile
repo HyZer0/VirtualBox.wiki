@@ -6,7 +6,7 @@
 ** ネットワークとホスト名でイーサネット(enpOs3)を「オフ」→「オン」にする
 * インストール後、GUIからCLIに変更するため、以下のコマンドを実行
 <pre><code># systemctl set-default multi-user.target
-# shutdown -hr now</code></pre>
+ #　shutdown -hr now</code></pre>
 
 * /etc/profile を開く
 <pre><code># vi /etc/profile</code></pre>
